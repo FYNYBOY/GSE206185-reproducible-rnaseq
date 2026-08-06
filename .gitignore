@@ -28,3 +28,28 @@ logs/*.log
 .Rproj.user/
 .DS_Store
 Thumbs.db
+# Additional generated analysis outputs
+results/deseq2/
+results/pca/
+results/heatmaps/
+results/volcano/
+results/enrichment/
+results/gsea/
+results/source_data/
+
+# Raw sequencing data
+data/fastq/
+data/sra/
+
+# Quantification files (large and reproducible)
+**/quant.sf
+**/lib_format_counts.json
+**/cmd_info.json
+**/meta_info.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc

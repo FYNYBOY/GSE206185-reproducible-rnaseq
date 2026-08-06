@@ -1,4 +1,4 @@
-# Raw sequencing data
+ Raw sequencing data
 data/fastq/
 data/sra/
 
@@ -6,13 +6,14 @@ data/sra/
 tmp/
 
 # Large reference files and indexes
-reference/*.fa
-reference/*.fasta
-reference/*.fa.gz
-reference/*.fasta.gz
-reference/*.gtf
-reference/*.gtf.gz
-reference/salmon_index/
+reference/**/*.fa
+reference/**/*.fasta
+reference/**/*.fa.gz
+reference/**/*.fasta.gz
+reference/**/*.gtf
+reference/**/*.gtf.gz
+reference/**/salmon_index*/
+reference/salmon_index*/
 
 # Generated analysis outputs
 results/fastqc/

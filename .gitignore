@@ -53,3 +53,4 @@ data/sra/
 # Python cache
 __pycache__/
 *.pyc
+logs/

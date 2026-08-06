@@ -1,0 +1,30 @@
+# Raw sequencing data
+data/fastq/
+data/sra/
+
+# Temporary files
+tmp/
+
+# Large reference files and indexes
+reference/*.fa
+reference/*.fasta
+reference/*.fa.gz
+reference/*.fasta.gz
+reference/*.gtf
+reference/*.gtf.gz
+reference/salmon_index/
+
+# Generated analysis outputs
+results/fastqc/
+results/multiqc/
+results/salmon/
+
+# Logs that can become large
+logs/*.log
+
+# R and operating-system files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db

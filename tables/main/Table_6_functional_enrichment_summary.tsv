@@ -1,0 +1,4 @@
+contrast	background_entrez_genes	upregulated_entrez_genes	downregulated_entrez_genes	GO_BP_up	GO_BP_down	KEGG_up	KEGG_down	Hallmark_GSEA_FDR05	Hallmark_GSEA_positive	Hallmark_GSEA_negative
+Y537S_DMSO_vs_WT_DMSO	14494	380	425	30	8	3	1	11	6	5
+Y537S_OTX015_vs_WT_DMSO	14494	865	1487	63	14	5	10	26	20	6
+Y537S_OTX015_vs_Y537S_DMSO	14494	871	1327	56	3	6	3	20	13	7

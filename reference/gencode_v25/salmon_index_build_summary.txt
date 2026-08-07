@@ -1,0 +1,28 @@
+Salmon index build summary
+
+Recorded: Thu Aug  6 15:47:36 CDT 2026
+Salmon version: salmon 2.4.1
+Reference annotation: GENCODE v25
+Genome assembly: GRCh38 primary assembly
+Index type: decoy-aware transcriptome-plus-genome index
+K-mer length: 31
+Threads used during build: 12
+
+Transcript sequences: 198093
+Genome decoy sequences: 194
+Gentrome sequences: 198287
+Indexed references reported by Salmon: 197505
+
+Index directory: reference/salmon_index_gencode_v25
+Index size: 8.5G
+
+Index files:
+duplicate_clusters.tsv	168065 bytes
+index.ctab	2191717696 bytes
+index.ectab	286160064 bytes
+index.refinfo	25288795 bytes
+index.ssi	3033246901 bytes
+index.ssi.mphf	125340198 bytes
+info.json	835 bytes
+refseq.bin	3393535352 bytes
+refseq_offsets.json	1902372 bytes

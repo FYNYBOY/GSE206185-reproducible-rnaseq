@@ -55,3 +55,4 @@ data/sra/
 __pycache__/
 *.pyc
 logs/
+reference/**/decoys.txt

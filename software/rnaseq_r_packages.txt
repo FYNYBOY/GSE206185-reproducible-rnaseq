@@ -140,6 +140,7 @@ r-ape                                5.8_1            r44h3704496_2         cond
 r-aplot                              0.3.1            r44hc72bb7e_0         conda-forge
 r-askpass                            1.2.1            r44h54b55ab_1         conda-forge
 r-assertthat                         0.2.1            r44hc72bb7e_6         conda-forge
+r-babelgene                          22.9             r44hc72bb7e_4         conda-forge
 r-backports                          1.5.1            r44h54b55ab_0         conda-forge
 r-base                               4.4.3            h502d0c9_11           conda-forge
 r-base64enc                          0.1_6            r44h54b55ab_0         conda-forge
@@ -234,6 +235,7 @@ r-matrixstats                        1.5.0            r44h54b55ab_1         cond
 r-memoise                            2.0.1            r44hc72bb7e_4         conda-forge
 r-mime                               0.13             r44h54b55ab_1         conda-forge
 r-modelr                             0.1.11           r44hc72bb7e_3         conda-forge
+r-msigdbr                            26.1.0           r44hc72bb7e_0         conda-forge
 r-munsell                            0.5.1            r44hc72bb7e_2         conda-forge
 r-mvtnorm                            1.4_2            r44h11cdb10_0         conda-forge
 r-nlme                               3.1_170          r44heaba542_0         conda-forge

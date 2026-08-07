@@ -143,6 +143,7 @@ dependencies:
   - r-aplot=0.3.1
   - r-askpass=1.2.1
   - r-assertthat=0.2.1
+  - r-babelgene=22.9
   - r-backports=1.5.1
   - r-base=4.4.3
   - r-base64enc=0.1_6
@@ -237,6 +238,7 @@ dependencies:
   - r-memoise=2.0.1
   - r-mime=0.13
   - r-modelr=0.1.11
+  - r-msigdbr=26.1.0
   - r-munsell=0.5.1
   - r-mvtnorm=1.4_2
   - r-nlme=3.1_170

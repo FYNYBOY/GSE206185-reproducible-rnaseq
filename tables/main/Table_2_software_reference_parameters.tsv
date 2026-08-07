@@ -1,0 +1,34 @@
+Category	Software_or_resource	Version_or_parameter
+Raw-data retrieval	SRA Toolkit prefetch	3.4.1
+FASTQ conversion	SRA Toolkit fasterq-dump	3.4.1
+Sequence QC	FastQC	0.12.1
+QC aggregation	MultiQC	1.35
+FASTQ statistics	SeqKit	2.13.0
+Reference annotation	GENCODE	release 25
+Genome assembly	GRCh38 primary assembly	GRCh38
+Transcript quantification	Salmon	2.4.1
+Salmon index k-mer length	Salmon	k = 31
+Salmon mapping mode	Salmon selective alignment	default selective-alignment mode
+Library-type handling	Automatic inference	SR for all six libraries
+R	R	4.4.3
+Bioconductor	Bioconductor	3.20
+tximport	tximport	1.34.0
+tximport abundance-to-count method	tximport	countsFromAbundance = lengthScaledTPM
+DESeq2	DESeq2	1.46.0
+DESeq2 design	DESeq2	~ condition
+DESeq2 test	DESeq2	Wald
+DESeq2 dispersion fit	DESeq2	parametric
+Low-expression filtering	DESeq2 preprocessing	counts >= 10 in at least 2 samples
+Fold-change shrinkage	apeglm	1.28.0
+Gene annotation	AnnotationDbi / org.Hs.eg.db	org.Hs.eg.db 3.20.0
+GO/KEGG enrichment	clusterProfiler	clusterProfiler 4.14.0
+Hallmark gene sets	MSigDB Hallmark via msigdbr	H collection
+GSEA engine	fgsea	1.32.2
+GSEA ranking metric	DESeq2 Wald statistic	signed Wald statistic
+GSEA gene-set size	fgseaMultilevel	15-500 genes; eps = 0
+Differential-expression threshold	DESeq2 + apeglm	FDR < 0.05 and |shrunken log2FC| >= 1
+Hallmark GSEA threshold	fgsea	FDR < 0.05
+Heatmap transformation	DESeq2 VST	variance-stabilizing transformation
+Heatmap distance	Euclidean	Euclidean
+Heatmap linkage	Complete linkage	complete
+Version control	Git	version-controlled workflow

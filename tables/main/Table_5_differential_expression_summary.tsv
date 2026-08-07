@@ -1,0 +1,4 @@
+contrast	numerator	denominator	tested_genes	genes_with_finite_padj	upregulated	downregulated	total_significant	alpha	absolute_log2fc_threshold
+Y537S_DMSO_vs_WT_DMSO	Y537S_DMSO	WT_DMSO	16503	16503	401	445	846	0.05	1
+Y537S_OTX015_vs_WT_DMSO	Y537S_OTX015	WT_DMSO	16503	16503	962	1577	2539	0.05	1
+Y537S_OTX015_vs_Y537S_DMSO	Y537S_OTX015	Y537S_DMSO	16503	16503	959	1400	2359	0.05	1

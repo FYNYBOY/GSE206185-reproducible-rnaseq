@@ -56,3 +56,10 @@ __pycache__/
 *.pyc
 logs/
 reference/**/decoys.txt
+
+# Generated manuscript figures
+figures/**/*.tiff
+figures/**/*.tif
+figures/**/*.pdf
+figures/**/*.png
+figures/**/*.svg

@@ -231,7 +231,7 @@ fwrite(
   summary,
   file.path(
     table_dir,
-    "Table_S_leading_edge_summary.tsv"
+    "Table_S1_leading_edge_summary.tsv"
   ),
   sep = "\t"
 )

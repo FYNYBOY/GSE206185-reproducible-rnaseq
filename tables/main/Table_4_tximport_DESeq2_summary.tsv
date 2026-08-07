@@ -1,0 +1,7 @@
+metric	value
+samples	6
+transcript_to_gene_mappings	198093
+genes_imported	57627
+genes_before_filtering	57627
+genes_after_filtering	16503
+genes_removed	41124

@@ -316,8 +316,8 @@ Outputs include:
 
 - **Figure 5A** — PCA
 - **Figure 5B** — Sample-distance heatmap
-- **Supplementary Figure S6** — PCA scree plot
-- **Supplementary Figure S7** — Sample-correlation heatmap
+- **Supplementary Figure S1** — PCA scree plot
+- **Supplementary Figure S2** — Sample-correlation heatmap
 
 ---
 

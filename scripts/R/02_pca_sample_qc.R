@@ -142,7 +142,7 @@ variance_table <- data.frame(
 
 fwrite(
   variance_table,
-  file.path(source_dir, "Figure_S6_PCA_variance.tsv"),
+  file.path(source_dir, "Figure_S1_PCA_variance.tsv"),
   sep = "\t"
 )
 
@@ -233,7 +233,7 @@ p_scree <- ggplot(
 ggsave(
   filename = file.path(
     supp_figure_dir,
-    "Figure_S6_PCA_scree_plot.pdf"
+    "Figure_S1_PCA_scree_plot.pdf"
   ),
   plot = p_scree,
   width = 7,
@@ -243,7 +243,7 @@ ggsave(
 ggsave(
   filename = file.path(
     supp_figure_dir,
-    "Figure_S6_PCA_scree_plot.tiff"
+    "Figure_S1_PCA_scree_plot.tiff"
   ),
   plot = p_scree,
   width = 7,
@@ -338,7 +338,7 @@ fwrite(
   ),
   file.path(
     source_dir,
-    "Figure_S7_sample_correlation_matrix.tsv"
+    "Figure_S2_sample_correlation_matrix.tsv"
   ),
   sep = "\t"
 )
@@ -346,7 +346,7 @@ fwrite(
 pdf(
   file.path(
     supp_figure_dir,
-    "Figure_S7_sample_correlation_heatmap.pdf"
+    "Figure_S2_sample_correlation_heatmap.pdf"
   ),
   width = 7,
   height = 6
@@ -364,7 +364,7 @@ dev.off()
 tiff(
   file.path(
     supp_figure_dir,
-    "Figure_S7_sample_correlation_heatmap.tiff"
+    "Figure_S2_sample_correlation_heatmap.tiff"
   ),
   width = 7,
   height = 6,

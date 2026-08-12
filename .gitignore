@@ -63,3 +63,7 @@ figures/**/*.tif
 figures/**/*.pdf
 figures/**/*.png
 figures/**/*.svg
+
+# Local archives not for public repository
+archive/
+GSE206185_manuscript_v1_code.zip

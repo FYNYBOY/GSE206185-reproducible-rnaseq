@@ -11,7 +11,7 @@ suppressPackageStartupMessages({
 
 options(stringsAsFactors = FALSE)
 
-project_dir <- "/mnt/d/GSE206185_RNAseq_Manuscript"
+project_dir <- normalizePath(".", mustWork = TRUE)
 
 dds_file <- file.path(
   project_dir,
@@ -584,7 +584,7 @@ fwrite(
   count_plot_data,
   file.path(
     source_dir,
-    "Figure_6A_DEG_count_source_data.tsv"
+    "Figure_6_DEG_count_source_data.tsv"
   ),
   sep = "\t"
 )
@@ -629,7 +629,7 @@ p_count <- ggplot(
 ggsave(
   file.path(
     figure_dir,
-    "Figure_6A_DEG_summary.pdf"
+    "Figure_6_DEG_summary.pdf"
   ),
   p_count,
   width = 8,
@@ -639,7 +639,7 @@ ggsave(
 ggsave(
   file.path(
     figure_dir,
-    "Figure_6A_DEG_summary.tiff"
+    "Figure_6_DEG_summary.tiff"
   ),
   p_count,
   width = 8,

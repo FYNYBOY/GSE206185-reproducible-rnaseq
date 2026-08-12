@@ -9,7 +9,7 @@ suppressPackageStartupMessages({
   library(RColorBrewer)
 })
 
-project_dir <- "/mnt/d/GSE206185_RNAseq_Manuscript"
+project_dir <- normalizePath(".", mustWork = TRUE)
 
 vsd_file <- file.path(
   project_dir,

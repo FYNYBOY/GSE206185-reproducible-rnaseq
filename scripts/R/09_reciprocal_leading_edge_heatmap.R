@@ -5,7 +5,7 @@ suppressPackageStartupMessages({
   library(ggplot2)
 })
 
-project_dir <- "/mnt/d/GSE206185_RNAseq_Manuscript"
+project_dir <- normalizePath(".", mustWork = TRUE)
 
 input_file <- file.path(
   project_dir,

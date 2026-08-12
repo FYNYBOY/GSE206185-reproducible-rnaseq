@@ -4,7 +4,7 @@ suppressPackageStartupMessages({
   library(data.table)
 })
 
-project_dir <- "/mnt/d/GSE206185_RNAseq_Manuscript"
+project_dir <- normalizePath(".", mustWork = TRUE)
 
 table_dir <- file.path(
   project_dir,

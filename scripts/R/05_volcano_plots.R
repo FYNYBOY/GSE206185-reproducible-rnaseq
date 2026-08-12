@@ -7,7 +7,7 @@ suppressPackageStartupMessages({
   library(patchwork)
 })
 
-project_dir <- "/mnt/d/GSE206185_RNAseq_Manuscript"
+project_dir <- normalizePath(".", mustWork = TRUE)
 
 contrast_dir <- file.path(
   project_dir,

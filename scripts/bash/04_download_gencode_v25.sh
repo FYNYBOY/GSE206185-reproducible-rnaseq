@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PROJECT="/mnt/d/GSE206185_RNAseq_Manuscript"
+PROJECT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 REF="${PROJECT}/reference/gencode_v25"
 LOG="${PROJECT}/logs/reference"
 

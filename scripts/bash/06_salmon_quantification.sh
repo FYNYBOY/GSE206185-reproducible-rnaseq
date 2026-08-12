@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-PROJECT="/mnt/d/GSE206185_RNAseq_Manuscript"
+PROJECT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 INDEX="${PROJECT}/reference/salmon_index_gencode_v25"
 FASTQ_DIR="${PROJECT}/data/fastq"
 OUT_DIR="${PROJECT}/results/salmon"

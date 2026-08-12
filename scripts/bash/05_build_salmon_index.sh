@@ -6,7 +6,7 @@ set -euo pipefail
 # Build a decoy-aware Salmon index for GENCODE v25 / GRCh38
 # ============================================================
 
-PROJECT="/mnt/d/GSE206185_RNAseq_Manuscript"
+PROJECT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 
 REF_DIR="${PROJECT}/reference/gencode_v25"
 INDEX_DIR="${PROJECT}/reference/salmon_index_gencode_v25"

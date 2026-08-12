@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-PROJECT="/mnt/d/GSE206185_RNAseq_Manuscript"
+PROJECT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 THREADS=8
 
 cd "$PROJECT"

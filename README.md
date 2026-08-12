@@ -356,7 +356,7 @@ Fold-change shrinkage was applied using apeglm.
 
 These results are summarized in:
 
-- **Figure 6A**
+- **Figure 6**
 - **Table 5**
 
 Complete and significant gene-level results are stored under:
@@ -621,7 +621,7 @@ The workflow currently generates the following principal manuscript figures:
 | Figure 4 | Salmon quantification QC |
 | Figure 5A | Principal-component analysis |
 | Figure 5B | Sample-distance heatmap |
-| Figure 6A | Differential-expression summary |
+| Figure 6 | Differential-expression summary |
 | Figure 7 | Top-50 variable-gene heatmap |
 | Figure 8 | Combined volcano plots |
 | Figure 9 | Functional enrichment analysis |

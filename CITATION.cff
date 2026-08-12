@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite this software and the associated manuscript."
+type: software
+title: "GSE206185 Reproducible RNA-seq Workflow"
+version: 1.0.0
+date-released: 2026-08-12
+
+authors:
+  - family-names: "Nasir"
+    given-names: "Fairuz Yashfi"
+  - family-names: "Obaid"
+    given-names: "Monira"
+  - family-names: "Udden"
+    given-names: "S M Nashir"
+
+repository-code: "https://github.com/FYNYBOY/GSE206185-reproducible-rnaseq"
+
+keywords:
+  - RNA-seq
+  - transcriptomics
+  - Salmon
+  - DESeq2
+  - ESR1
+  - Y537S
+  - OTX015
+  - GSE206185
+  - reproducible research
+
+license: MIT
+
+abstract: >
+  A reproducible end-to-end RNA-seq analysis workflow for the public GSE206185
+  dataset, integrating sequencing-data acquisition, quality assessment, Salmon
+  transcript quantification, tximport gene-level summarization, DESeq2
+  differential-expression analysis, principal-component and sample-level
+  analyses, functional enrichment, Hallmark gene-set enrichment analysis,
+  reciprocal pathway analysis, and leading-edge analysis.

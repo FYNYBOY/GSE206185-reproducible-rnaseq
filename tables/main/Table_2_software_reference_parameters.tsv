@@ -20,13 +20,13 @@ DESeq2 test	DESeq2	Wald
 DESeq2 dispersion fit	DESeq2	parametric
 Low-expression filtering	DESeq2 preprocessing	counts >= 10 in at least 2 samples
 Fold-change shrinkage	apeglm	1.28.0
-Gene annotation	AnnotationDbi / org.Hs.eg.db	org.Hs.eg.db 3.20.0
-GO/KEGG enrichment	clusterProfiler	clusterProfiler 4.14.0
-Hallmark gene sets	MSigDB Hallmark via msigdbr	H collection
+Gene annotation	AnnotationDbi / org.Hs.eg.db	AnnotationDbi 1.68.0 / org.Hs.eg.db 3.20.0
+GO-BP/KEGG enrichment	clusterProfiler	clusterProfiler 4.14.0
+Hallmark gene sets	msigdbr / MSigDB Hallmark collection	26.1.0; H collection
 GSEA engine	fgsea	1.32.2
 GSEA ranking metric	DESeq2 Wald statistic	signed Wald statistic
-GSEA gene-set size	fgseaMultilevel	15-500 genes; eps = 0
-Differential-expression threshold	DESeq2 + apeglm	FDR < 0.05 and |shrunken log2FC| >= 1
+GSEA gene-set size	fgseaMultilevel	15–500 genes; eps = 0
+Differential-expression threshold	DESeq2 + apeglm	FDR < 0.05 and |shrunken log₂FC| ≥ 1
 Hallmark GSEA threshold	fgsea	FDR < 0.05
 Heatmap transformation	DESeq2 VST	variance-stabilizing transformation
 Heatmap distance	Euclidean	Euclidean

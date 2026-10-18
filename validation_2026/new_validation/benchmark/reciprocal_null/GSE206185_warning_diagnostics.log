@@ -1,0 +1,29 @@
+Simulation 101: mutation=1764, treatment=26, opposite=7, closer=7, seconds=12.6
+Simulation 102: mutation=1728, treatment=19, opposite=13, closer=13, seconds=10.4
+Simulation 103: mutation=1628, treatment=18, opposite=9, closer=9, seconds=10.9
+Simulation 104: mutation=1752, treatment=27, opposite=12, closer=12, seconds=13.0
+Simulation 105: mutation=1698, treatment=21, opposite=6, closer=6, seconds=11.2
+Simulation 106: mutation=1642, treatment=25, opposite=8, closer=8, seconds=12.1
+Simulation 107: mutation=1653, treatment=20, opposite=9, closer=9, seconds=13.0
+Simulation 108: mutation=1660, treatment=32, opposite=15, closer=15, seconds=13.3
+Simulation 109: mutation=1689, treatment=16, opposite=8, closer=8, seconds=13.3
+Simulation 110: mutation=1782, treatment=10, opposite=3, closer=3, seconds=12.8
+
+=== Completed null simulations ===
+Replicates: 110 
+ mutation_significant treatment_significant opposite_direction  closer_to_WT  
+ Min.   :1603         Min.   : 7.00         Min.   : 2.00      Min.   : 2.00  
+ 1st Qu.:1669         1st Qu.:17.00         1st Qu.: 7.25      1st Qu.: 7.25  
+ Median :1694         Median :22.00         Median :10.00      Median :10.00  
+ Mean   :1694         Mean   :22.78         Mean   :10.69      Mean   :10.57  
+ 3rd Qu.:1723         3rd Qu.:27.00         3rd Qu.:13.00      3rd Qu.:13.00  
+ Max.   :1782         Max.   :43.00         Max.   :24.00      Max.   :24.00  
+
+Observed opposite-direction genes: 329
+Observed closer-to-WT candidates: 305
+
+Simulations reaching observed counts:
+Opposite-direction: 0 
+Closer-to-WT: 0 
+
+Results saved: benchmark/reciprocal_null/GSE206185_null_simulations.csv 

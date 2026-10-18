@@ -1,0 +1,23 @@
+# Paths are relative to the project root unless absolute.
+samples: config/samples.csv
+reference:
+  transcript_fasta: reference/gencode.v25.transcripts.fa.gz
+  genome_fasta: reference/GRCh38.primary_assembly.genome.fa.gz
+  gtf: reference/gencode.v25.annotation.gtf.gz
+  salmon_index: results/reference/salmon_index
+analysis:
+  design: "~ condition"
+  reference_level: WT_DMSO
+  min_count: 10
+  min_samples: 2
+  fdr: 0.05
+  lfc_threshold: 1
+  contrasts:
+    - [Y537S_DMSO, WT_DMSO]
+    - [Y537S_OTX015, Y537S_DMSO]
+    - [Y537S_OTX015, WT_DMSO]
+resources:
+  threads: 4
+  salmon_libtype: A
+  fragment_length: 200
+  fragment_sd: 20

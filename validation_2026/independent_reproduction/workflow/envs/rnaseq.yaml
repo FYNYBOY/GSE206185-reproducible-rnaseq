@@ -1,0 +1,18 @@
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - snakemake>=8,<10
+  - sra-tools
+  - fastqc
+  - multiqc
+  - salmon
+  - samtools
+  - r-base=4.4
+  - bioconductor-tximport
+  - bioconductor-deseq2
+  - bioconductor-apeglm
+  - bioconductor-rtracklayer
+  - r-yaml
+  - r-data.table

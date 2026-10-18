@@ -1,0 +1,28 @@
+[2026-10-17 07:48:55,917] multiqc                                            [DEBUG  ]  This is MultiQC v1.21
+[2026-10-17 07:48:55,918] multiqc                                            [DEBUG  ]  Command used: /usr/bin/multiqc results/fastqc --outdir results/multiqc --filename GSE188706_multiqc_report.html --force
+[2026-10-17 07:48:56,412] multiqc                                            [WARNING]  MultiQC Version v1.35 now available!
+[2026-10-17 07:48:56,412] multiqc                                            [DEBUG  ]  Latest MultiQC version is v1.35, released 2026-05-13
+[2026-10-17 07:48:56,412] multiqc                                            [DEBUG  ]  Working dir : /home/nash/rnaseq_methods/GSE206185_External_Validation_Benchmark
+[2026-10-17 07:48:56,412] multiqc                                            [DEBUG  ]  Template    : default
+[2026-10-17 07:48:56,412] multiqc                                            [DEBUG  ]  Running Python 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+[2026-10-17 07:48:56,412] multiqc                                            [DEBUG  ]  Analysing modules: custom_content, ccs, ngsderive, purple, conpair, isoseq, lima, peddy, somalier, methylqa, mosdepth, phantompeakqualtools, qualimap, bamdst, preseq, hifiasm, quast, qorts, rna_seqc, rockhopper, rsem, rseqc, busco, bustools, goleft_indexcov, gffcompare, disambiguate, supernova, deeptools, sargasso, verifybamid, mirtrace, happy, mirtop, sambamba, gopeaks, homer, hops, macs2, theta2, snpeff, gatk, htseq, bcftools, featureCounts, fgbio, dragen, dragen_fastqc, dedup, pbmarkdup, damageprofiler, mapdamage, biobambam2, jcvi, mtnucratio, picard, vep, bakta, prokka, qc3C, nanostat, samblaster, samtools, sexdeterrmine, seqera_cli, eigenstratdatabasetools, bamtools, jellyfish, vcftools, longranger, stacks, varscan2, snippy, umitools, truvari, megahit, bbmap, bismark, biscuit, diamond, hicexplorer, hicup, hicpro, salmon, kallisto, slamdunk, star, hisat2, tophat, bowtie2, bowtie1, cellranger, snpsplit, odgi, pangolin, nextclade, freyja, humid, kat, leehom, librarian, nonpareil, adapterRemoval, bbduk, clipandmerge, cutadapt, flexbar, sourmash, kaiju, bracken, kraken, malt, motus, trimmomatic, sickle, skewer, sortmerna, biobloomtools, fastq_screen, afterqc, fastp, fastqc, filtlong, prinseqplusplus, pychopper, porechop, pycoqc, minionqc, anglerfish, multivcfanalyzer, clusterflow, checkqc, bcl2fastq, bclconvert, interop, ivar, flash, seqyclean, optitype, whatshap, spaceranger, xenome, xengsort, metaphlan, seqwho
+[2026-10-17 07:48:56,412] multiqc                                            [DEBUG  ]  Using temporary directory for creating report: /tmp/tmp33uy5h3k
+[2026-10-17 07:48:56,416] multiqc                                            [INFO   ]  Search path : /home/nash/rnaseq_methods/GSE206185_External_Validation_Benchmark/results/fastqc
+[2026-10-17 07:48:56,574] multiqc                                            [DEBUG  ]  Summary of files that were skipped by the search: [skipped_module_specific_max_filesize: 234] // [skipped_no_match: 18]
+[2026-10-17 07:48:56,589] multiqc                                            [DEBUG  ]  No samples found: custom_content
+[2026-10-17 07:48:56,606] multiqc.modules.fastqc.fastqc                      [INFO   ]  Found 18 reports
+[2026-10-17 07:48:56,607] multiqc.utils.util_functions                       [DEBUG  ]  Wrote data file multiqc_fastqc.txt
+[2026-10-17 07:48:56,741] multiqc.plots.plotly.heatmap                       [DEBUG  ]  Resizing from 450x594 to fit the maximum size 900x500
+[2026-10-17 07:48:56,741] multiqc.plots.plotly.heatmap                       [DEBUG  ]  Heatmap size: 900x500, px per element: 90.00x27.78
+[2026-10-17 07:48:56,747] multiqc.utils.software_versions                    [DEBUG  ]  Reading software versions from config.software_versions
+[2026-10-17 07:48:56,747] multiqc.utils.util_functions                       [DEBUG  ]  Wrote data file multiqc_software_versions.txt
+[2026-10-17 07:48:56,756] multiqc.utils.util_functions                       [DEBUG  ]  Wrote data file multiqc_general_stats.txt
+[2026-10-17 07:48:56,756] multiqc                                            [DEBUG  ]  Compressing plot data
+[2026-10-17 07:48:56,847] multiqc.utils.util_functions                       [DEBUG  ]  Wrote data file multiqc_data.json
+[2026-10-17 07:48:56,847] multiqc                                            [INFO   ]  Report      : results/multiqc/GSE188706_multiqc_report.html
+[2026-10-17 07:48:56,847] multiqc                                            [INFO   ]  Data        : results/multiqc/GSE188706_multiqc_report_data
+[2026-10-17 07:48:56,847] multiqc                                            [DEBUG  ]  Moving data file from '/tmp/tmp33uy5h3k/multiqc_data' to '/home/nash/rnaseq_methods/GSE206185_External_Validation_Benchmark/results/multiqc/GSE188706_multiqc_report_data'
+[2026-10-17 07:48:56,850] multiqc                                            [DEBUG  ]  Full report path: /home/nash/rnaseq_methods/GSE206185_External_Validation_Benchmark/results/multiqc/GSE188706_multiqc_report.html
+[2026-10-17 07:48:56,878] multiqc                                            [ERROR  ]  Could not include file 'assets/js/packages/jszip.min.js': [Errno 2] No such file or directory: '/tmp/tmp33uy5h3k/assets/js/packages/jszip.min.js'
+[2026-10-17 07:48:56,878] multiqc                                            [ERROR  ]  Could not include file 'assets/js/packages/plotly-2.27.0.min.js': [Errno 2] No such file or directory: '/tmp/tmp33uy5h3k/assets/js/packages/plotly-2.27.0.min.js'
+[2026-10-17 07:48:56,900] multiqc                                            [INFO   ]  MultiQC complete

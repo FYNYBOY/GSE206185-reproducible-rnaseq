@@ -1,0 +1,4 @@
+"comparison","pathways_compared","fgsea_significant","CAMERA_significant","shared_significant","union_significant","jaccard","direction_agreement_shared"
+"G1_100nM_vs_Vehicle",49,10,4,4,10,0.4,1
+"G1_1uM_vs_Vehicle",49,34,26,26,34,0.764705882352941,1
+"G1_1uM_vs_G1_100nM",49,33,26,26,33,0.787878787878788,1

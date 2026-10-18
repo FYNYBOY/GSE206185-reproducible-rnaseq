@@ -1,0 +1,5 @@
+# Manuscript Data and Code Availability — draft
+
+Raw RNA sequencing data are available through the NCBI Gene Expression Omnibus and Sequence Read Archive under GSE206185 (original case study) and GSE188706 (technical portability evaluation). The baseline GSE206185 scripts and original figures/tables are provided in https://github.com/FYNYBOY/GSE206185-reproducible-rnaseq. New independent-reproduction and post-review validation outputs, scripts, model-assumption sensitivity checks, and machine-readable benchmark tables will be archived **separately** in the repository's `validation_2026/` folder when collection, verification, and upload are complete. The file manifest will include SHA-256 checksums and a description of analysis provenance. Original submitted results will be retained unchanged.
+
+**AUTHOR ACTION BEFORE SUBMISSION:** After public upload, replace the future-tense sentence with a verified URL such as the actual folder address and immutable commit SHA; check the link in a logged-out browser. This folder is not currently confirmed published. Do not state that new scripts/data are publicly deposited until the upload and verification are complete.

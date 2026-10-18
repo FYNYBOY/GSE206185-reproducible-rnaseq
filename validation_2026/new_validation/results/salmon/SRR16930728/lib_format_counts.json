@@ -1,0 +1,13 @@
+{
+  "read_files": [
+    "external_dataset/trimmed_fastq/SRR16930728_1.fastq.gz",
+    "external_dataset/trimmed_fastq/SRR16930728_2.fastq.gz"
+  ],
+  "expected_format": "IU",
+  "compatible_fragment_ratio": 1.0,
+  "num_compatible_fragments": 7538632,
+  "num_assigned_fragments": 7538632,
+  "num_frags_with_concordant_consistent_mappings": 7242332,
+  "num_frags_with_inconsistent_or_orphan_mappings": 296300,
+  "strand_mapping_bias": 0.0
+}

@@ -1,0 +1,139 @@
+import csv
+from pathlib import Path
+configfile: "config/config.yaml"
+with open(config["samples"], newline="") as f:
+    SAMPLE_ROWS = list(csv.DictReader(f))
+RUNS = [r["sra_run"] for r in SAMPLE_ROWS]
+CONTRASTS = [f"{a}_vs_{b}" for a, b in config["analysis"]["contrasts"]]
+INDEX = config["reference"]["salmon_index"]
+rule all:
+    input:
+        "results/validation/validated.txt",
+        "results/qc/multiqc_report.html",
+        expand("results/salmon/{run}/quant.sf", run=RUNS),
+        expand("results/analysis/{contrast}.csv", contrast=CONTRASTS),
+        "results/analysis/sessionInfo.txt",
+        "results/analysis/dds.rds",
+        "results/reversal/all_genes_reversal_analysis.csv",
+        "results/reversal/opposite_direction_331_genes.csv",
+        "results/reversal/closer_to_WT_candidates.csv",
+        "results/reversal/all_genes_reversal_analysis_annotated.csv",
+        "results/reversal/opposite_direction_331_genes_annotated.csv",
+        "results/reversal/closer_to_WT_candidates_annotated.csv",
+        "results/enrichment/hallmark_ORA_306_closer_to_WT.csv",
+        "results/enrichment/hallmark_fgsea_mutation.csv",
+        "results/enrichment/hallmark_fgsea_treatment.csv",
+        "results/enrichment/hallmark_fgsea_comparison_validation.csv",
+        "results/enrichment/global_transcriptional_correlation_validation.csv"
+
+rule validate:
+    input: config["samples"], "config/config.yaml"
+    output: "results/validation/validated.txt"
+    shell: "python workflow/scripts/validate.py config/config.yaml {output}"
+rule fastqc:
+    input: "results/fastq/{run}.fastq.gz"
+    output: "results/qc/fastqc/{run}_fastqc.zip", "results/qc/fastqc/{run}_fastqc.html"
+    shell: "mkdir -p results/qc/fastqc; fastqc -o results/qc/fastqc {input}"
+rule multiqc:
+    input: expand("results/qc/fastqc/{run}_fastqc.zip", run=RUNS)
+    output: "results/qc/multiqc_report.html"
+    shell: "multiqc results/qc/fastqc -o results/qc --filename multiqc_report.html --force"
+rule decoys:
+    input: config["reference"]["genome_fasta"]
+    output: "results/reference/decoys.txt"
+    shell: "mkdir -p results/reference; (gzip -cd {input} | grep '^>' | cut -d ' ' -f1 | sed 's/^>//') > {output}"
+rule gentrome:
+    input: config["reference"]["transcript_fasta"], config["reference"]["genome_fasta"]
+    output: "results/reference/gentrome.fa.gz"
+    shell: "mkdir -p results/reference; (gzip -cd {input[0]}; gzip -cd {input[1]}) | gzip -c > {output}"
+rule salmon_quant:
+    input: fastq="results/fastq/{run}.fastq.gz", idx=INDEX
+    output: "results/salmon/{run}/quant.sf"
+    threads: 4
+    params:
+        lib=config["resources"]["salmon_libtype"],
+        frag=config["resources"]["fragment_length"],
+        sd=config["resources"]["fragment_sd"]
+    shell:
+        "conda run -n rnaseq salmon quant -i {input.idx} -l {params.lib} -r {input.fastq} "
+        "--seqBias --gcBias --validateMappings "
+        "-p {threads} -o results/salmon/{wildcards.run}; test -s {output}"
+rule analysis:
+    input:
+        quant=expand("results/salmon/{run}/quant.sf", run=RUNS),
+        gtf=config["reference"]["gtf"],
+        validated="results/validation/validated.txt"
+    output:
+        expand("results/analysis/{contrast}.csv", contrast=CONTRASTS),
+        "results/analysis/sessionInfo.txt",
+        "results/analysis/dds.rds"
+    shell: "conda run -n rnaseq-r Rscript workflow/scripts/analysis.R config/config.yaml results/analysis"
+
+
+rule reversal:
+    input:
+        "results/analysis/Y537S_DMSO_vs_WT_DMSO.csv",
+        "results/analysis/Y537S_OTX015_vs_Y537S_DMSO.csv",
+        "results/analysis/Y537S_OTX015_vs_WT_DMSO.csv",
+        "results/analysis/dds.rds"
+    output:
+        "results/reversal/all_genes_reversal_analysis.csv",
+        "results/reversal/opposite_direction_331_genes.csv",
+        "results/reversal/closer_to_WT_candidates.csv"
+    shell:
+        "conda run -n rnaseq-r Rscript workflow/scripts/reversal_analysis.R"
+
+
+rule annotate_reversal:
+    input:
+        "results/reversal/all_genes_reversal_analysis.csv",
+        "results/reversal/opposite_direction_331_genes.csv",
+        "results/reversal/closer_to_WT_candidates.csv",
+        "reference/gencode.v25.annotation.gtf.gz"
+    output:
+        "results/reversal/all_genes_reversal_analysis_annotated.csv",
+        "results/reversal/opposite_direction_331_genes_annotated.csv",
+        "results/reversal/closer_to_WT_candidates_annotated.csv"
+    shell:
+        "conda run -n rnaseq-r Rscript workflow/scripts/annotate_reversal.R"
+
+
+rule hallmark_ora:
+    input:
+        "results/reversal/all_genes_reversal_analysis_annotated.csv",
+        "results/reversal/closer_to_WT_candidates_annotated.csv"
+    output:
+        "results/enrichment/hallmark_ORA_306_closer_to_WT.csv"
+    shell:
+        "conda run -n rnaseq-r Rscript workflow/scripts/hallmark_ora.R"
+
+
+rule hallmark_fgsea:
+    input:
+        "results/reversal/all_genes_reversal_analysis_annotated.csv",
+        "results/analysis/Y537S_DMSO_vs_WT_DMSO.csv",
+        "results/analysis/Y537S_OTX015_vs_Y537S_DMSO.csv"
+    output:
+        "results/enrichment/hallmark_fgsea_mutation.csv",
+        "results/enrichment/hallmark_fgsea_treatment.csv"
+    shell:
+        "conda run -n rnaseq-r Rscript workflow/scripts/hallmark_fgsea.R"
+
+
+rule compare_hallmark_fgsea:
+    input:
+        "results/enrichment/hallmark_fgsea_mutation.csv",
+        "results/enrichment/hallmark_fgsea_treatment.csv"
+    output:
+        "results/enrichment/hallmark_fgsea_comparison_validation.csv"
+    shell:
+        "conda run -n rnaseq-r Rscript workflow/scripts/compare_hallmark_fgsea.R"
+
+
+rule global_transcriptional_correlation:
+    input:
+        "results/reversal/all_genes_reversal_analysis_annotated.csv"
+    output:
+        "results/enrichment/global_transcriptional_correlation_validation.csv"
+    shell:
+        "conda run -n rnaseq-r Rscript workflow/scripts/global_transcriptional_correlation.R"

@@ -1,0 +1,10 @@
+salmon (rust port) v2.4.1
+start: Sat Oct 17 09:11:13 2026
+end:   Sat Oct 17 09:15:44 2026
+library type: IU
+mapping type: mapping
+observed fragments: 8047944
+mapped fragments:   7184677
+mapping rate: 89.2734%
+number of equivalence classes: 267952
+fragment length mean (sd): 230.24 (81.85)

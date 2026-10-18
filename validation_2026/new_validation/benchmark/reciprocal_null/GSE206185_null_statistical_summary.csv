@@ -1,0 +1,3 @@
+"measurement","observed","simulations","null_mean","null_sd","null_median","null_min","null_max","null_q025","null_q975","exceedances","empirical_p"
+"opposite_direction",329,110,10.6909090909091,4.46339948310569,10,2,24,3,21,0,0.00900900900900901
+"closer_to_WT",305,110,10.5727272727273,4.4131976609554,10,2,24,3,21,0,0.00900900900900901

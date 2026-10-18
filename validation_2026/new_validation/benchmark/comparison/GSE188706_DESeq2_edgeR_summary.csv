@@ -1,0 +1,4 @@
+"comparison","genes_compared","pearson","spearman","DESeq2_significant","edgeR_significant","shared_significant","union_significant","jaccard","direction_agreement"
+"G1_100nM_vs_Vehicle",13863,0.831161974662984,0.776424736672737,0,0,0,0,NA,NA
+"G1_1uM_vs_Vehicle",13863,0.928234908253581,0.917821402012961,695,872,558,1009,0.553022794846383,1
+"G1_1uM_vs_G1_100nM",13863,0.941730823531471,0.933364839058683,1013,1332,865,1480,0.584459459459459,1

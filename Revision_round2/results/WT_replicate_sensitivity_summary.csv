@@ -1,0 +1,5 @@
+subset,n,same_nonzero_sign,same_sign_both_abs_log2_ratio_ge_1,median_absolute_difference
+Mutation DEGs,848,848,778,0.7328982364891456
+Residual DEGs,2549,2548,2178,0.673003057509601
+Opposite-direction candidates,329,329,312,0.7631331344914161
+Closer-to-WT candidates,305,305,290,0.779006452565274

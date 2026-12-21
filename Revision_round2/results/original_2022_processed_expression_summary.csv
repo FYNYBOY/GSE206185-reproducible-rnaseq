@@ -1,0 +1,4 @@
+contrast,matched_genes,spearman,reproduced_degs,matched_reproduced_degs,same_direction,opposite_direction,zero_original_difference
+mutation,15817,0.6226933661672962,848,816,760,7,49
+residual,15817,0.7652138541442655,2549,2438,2227,3,208
+treatment,15817,0.8545773067323468,2386,2292,2123,11,158
